@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Webpage</title>
+
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+        }
+
+        header {
+            background: #38dc46;
+            color: white;
+            text-align: center;
+            padding: 20px;
+        }
+
+        nav {
+            display: flex;
+            justify-content: center;
+            background: #13b7c6;
+        
+        }
+
+        nav a {
+            color: white;
+            padding: 14px 20px;
+            text-decoration: none;
+            display: block;
+        }
+
+        .search-box {
+            display: flex;
+        }
+
+        .search-box input {
+            padding: 6px;
+            border: none;
+        }
+
+        .search-box button {
+            padding: 6px 10px;
+            background: #ff9800;
+            border: none;
+            color: white;
+            cursor: pointer;
+        }
+
+        .search-box button:hover {
+            background: #e68900;
+        }
+
+        nav a:hover {
+            background: #0cf4f8;
+        }
+
+        .container {
+            display: flex;
+            padding: 20px;
+            height: 400px;
+        }
+
+        .sidebar {
+            width: 25%;
+            background: #f4f4f4;
+            padding: 20px;
+
+        }
+
+        .content {
+            width: 75%;
+            padding: 20px;
+            margin-left: 900px;
+            background-color: antiquewhite;
+        }
+
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            margin-top: 80px;
+        }
+
+    </style>
+
+</head>
+
+<body>
+
+    <header>
+        <h1>Website</h1>
+        <p>Welcome to my webpage</p>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">About</a>
+        <a href="#">Services</a>
+        <a href="#">Contact</a>
+        <input type="text" placeholder="Search karo...">
+        <button>Search</button>
+    </nav>
+
+    <div class="container">
+
+        <div class="sidebar">
+            <h3>Sidebar</h3>
+            
+        </div>
+
+        <div class="content">
+            <h2>Main Content</h2>
+        </div>
+
+    </div>
+
+    <footer>
+        <p>© 2026 My Website</p>
+    </footer>
+
+</body>
+
+</html>

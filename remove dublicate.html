@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+
+<body>
+    <script>
+        let arrWithDup = [1, 2, 2, 3, 4, 4, 5];
+        let uniqueArr = [];
+        for (let i = 0; i < arrWithDup.length; i++) {
+            if (!uniqueArr.includes(arrWithDup[i])) {
+                uniqueArr.push(arrWithDup[i]);
+            }
+        }
+        console.log("Array without duplicates:", uniqueArr);
+    </script>
+</body>
+
+</html>
